@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakshman | Portfolio</title>
+    <!-- Modern Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">LAKSHMAN<span>.</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact" class="btn-primary">Hire Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section home">
+            <div class="home-content">
+                <p class="greeting">Welcome to my space</p>
+                <h1>Lakshman<br><span class="role-prefix">I am a </span><span class="dynamic-role" id="role-text">Java Developer</span></h1>
+                <div class="action-buttons">
+                    <a href="#about" class="btn-secondary">Explore My Work</a>
+                </div>
+            </div>
+            <div class="home-image">
+                <div class="image-wrapper">
+                    <!-- Right side image taking 5/8 width -->
+                    <img src="me1.jpeg" alt="Lakshman - Software Developer">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-container">
+                <p class="about-text">
+                    I am a highly motivated and detail-oriented software engineer with a strong foundation in designing, developing, and deploying robust applications. My journey in technology has been driven by a relentless curiosity and a passion for solving complex architectural challenges. With cross-stack proficiency, I bridge the gap between seamless user interfaces and powerful backend systems. My expertise spans a multitude of languages and frameworks. I believe in writing clean, maintainable, and scalable code that stands the test of time. Over the years, I have honed my ability to quickly adapt to new technologies, enabling me to stay at the forefront of the ever-evolving tech landscape. Collaboration and continuous learning are at the core of my professional ethos. Whether architecting a microservice, optimizing database queries, or fine-tuning CSS animations, I bring dedication and analytical rigor to every task. Aspiring to build solutions that not only fulfill business requirements but also deliver meaningful and delightful user experiences, I am constantly exploring innovative paradigms in software development. Welcome to my portfolio—a glimpse into my skills, background, and the passion I bring to the digital world.
+                </p>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section education">
+            <h2 class="section-title">Education Timeline</h2>
+            <div class="table-container">
+                <table class="education-table">
+                    <thead>
+                        <tr>
+                            <th>Degree / Level</th>
+                            <th>Institution</th>
+                            <th>Field of Study</th>
+                            <th>Year</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="badge">UG</span></td>
+                            <td>VSB Engineering College, Karur</td>
+                            <td>B.Tech - Information Technology</td>
+                            <td>2025 passout</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge">HSC</span></td>
+                            <td>Thikesar Alai Higher Secondary School, Manapparai</td>
+                            <td>Computer Science</td>
+                            <td>Completed</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge">SSLC</span></td>
+                            <td>Govt. High School, Anampatty</td>
+                            <td>General Studies</td>
+                            <td>Completed</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <h3>Personal Portfolio</h3>
+                    <p class="tech-stack"><strong>Tech Stack:</strong> HTML5, CSS3, JS</p>
+                    <ul class="project-points">
+                        <li>Designed and developed a fully responsive personal portfolio website to showcase technical skills.</li>
+                        <li>Implemented modern CSS techniques including radial gradients and dynamic animations.</li>
+                        <li>Utilized JavaScript for interactive elements such as rotating typography and skill ratings.</li>
+                    </ul>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <h3>Course Registration System</h3>
+                    <p class="tech-stack"><strong>Tech Stack:</strong> HTML5, CSS3, JS, Java, Hibernate, SQL, Spring</p>
+                    <ul class="project-points">
+                        <li>Engineered a robust backend using Java, Spring, and Hibernate to handle student enrollments.</li>
+                        <li>Designed a normalized relational database schema in SQL for secure data retrieval.</li>
+                        <li>Integrated a responsive frontend using HTML5, CSS3, and JavaScript, creating an intuitive interface.</li>
+                    </ul>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <h3>Job Portal System</h3>
+                    <p class="tech-stack"><strong>Tech Stack:</strong> HTML5, CSS3, JS</p>
+                    <ul class="project-points">
+                        <li><strong>Role: Front End Developer</strong> - College Final Year Project.</li>
+                        <li>Built the responsive frontend for a comprehensive job matching platform connecting job seekers with employers.</li>
+                        <li>Designed intuitive interfaces for secure authentication, profile management, and advanced search filtering.</li>
+                    </ul>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <h3>Automation apply job</h3>
+                    <p class="tech-stack"><strong>Tech Stack:</strong> n8n workflow</p>
+                    <ul class="project-points">
+                        <li>Automated repetitive job application workflows utilizing n8n, significantly reducing manual effort.</li>
+                        <li>Integrated various third-party APIs and email services to create a seamless end-to-end job pipeline.</li>
+                        <li>Designed complex conditional routing inside the automation to handle diverse responses.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="section certifications">
+            <h2 class="section-title">Certifications</h2>
+            <div class="cert-list">
+                <div class="cert-item">
+                    <span class="cert-org">UDEMY</span>
+                    <span class="cert-name">Java Full Course</span>
+                </div>
+                <div class="cert-item">
+                    <span class="cert-org">UDEMY</span>
+                    <span class="cert-name">Prompt Engineering, n8n Workflow automation</span>
+                </div>
+                <div class="cert-item">
+                    <span class="cert-org">LinkedIn Learning</span>
+                    <span class="cert-name">Full Stack Web developer</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills">
+            <h2 class="section-title">Technical Expertise</h2>
+            <div class="skills-grid" id="skills-container">
+                <!-- Dynamically populated via script.js -->
+            </div>
+        </section>
+
+        <!-- Form Section -->
+        <section id="contact" class="section contact">
+            <h2 class="section-title">Let's Connect</h2>
+            <div class="form-container">
+                <h3 class="form-title">HIRE ME</h3>
+                <form id="hire-form" action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+                    <!-- GET YOUR FREE ACCESS KEY AT https://web3forms.com/ AND PASTE IT BELOW -->
+                    <input type="hidden" name="access_key" id="web3forms_key" value="YOUR_ACCESS_KEY_HERE">
+                    <input type="hidden" name="subject" value="New Inquiry from Portfolio">
+                    <input type="hidden" name="from_name" value="Your Portfolio Website">
+                    <div class="row">
+                        <div class="input-group">
+                            <input type="text" id="name" name="name" required placeholder="Name">
+                            <label for="name">Name</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="tel" id="phone" name="phone" required placeholder="Phone Number">
+                            <label for="phone">Phone Number</label>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="input-group">
+                            <input type="email" id="email" name="email" required placeholder="Email Id">
+                            <label for="email">Email Id</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="text" id="company" name="company" placeholder="Company Name">
+                            <label for="company">Company Name</label>
+                        </div>
+                    </div>
+                    <div class="input-group full-width">
+                        <input type="text" id="role" name="role" placeholder="Role">
+                        <label for="role">Role</label>
+                    </div>
+                    <div class="input-group full-width">
+                        <textarea id="message" name="message" rows="5" required placeholder="Message"></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <button type="submit" class="submit-btn full-width">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>All rights received in 2026 owned by Lakshman</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
